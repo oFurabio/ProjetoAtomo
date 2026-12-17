@@ -153,5 +153,8 @@ public class GameManager : MonoBehaviour {
     public void FecharJogo() {
         Application.Quit();
         Debug.Log("Quit!");
+        #if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+        #endif
     }
 }
